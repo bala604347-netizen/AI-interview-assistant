@@ -23,5 +23,5 @@ if st.button("generate response"):
     temperature=0.7,
     max_tokens=1000
 )
-output = response.choices[0].message.content
-st.write(output)
+  output = response.choices[0].message.content
+ st.write(output)
