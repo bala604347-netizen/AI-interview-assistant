@@ -8,7 +8,7 @@ key = st.secrets["groq_api_key"]
 client = Groq(api_key = key)
 
 prompt = "Generate 5 interview questions for the role of" + role
-if st.buttom("generate response"):
+if st.button("generate response"):
  response = client.chat.completions.create(
     model="qwen/qwen3.8-27b",
     messages=[
